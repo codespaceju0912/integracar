@@ -1,0 +1,90 @@
+header{
+    background: linear-gradient(90deg, #f0ccd6, #d190a2, #889cd6);
+    padding: 15px 40px;
+}
+header h1{
+    color: white;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
+    color: white;
+    font-size: 1.2em;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 40px; 
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    opacity: 0.7;
+}
+
+section {
+    padding: 4px;
+    margin-bottom: 4px;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(137, 137, 141, 0.5);
+    text-align: center;
+}
+
+section img{
+    width: 45%;
+    height: 20%;
+}
+
+section:hover{
+    background-color: #acb0ce3a;
+    transform: perspective(700px) translateZ(10px);
+}
+section:hover h2{
+    color: rgb(36, 64, 143);
+}
+.botao {
+    display: inline-block;
+    background-color: #5761b8;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+section p{
+    font-size: 1.2em;
+}
+section h2{
+    font-size: 1.5em;
+    color: #6e78d4;
+}
+footer{
+    padding: 4px;
+    background: #8981d4;
+    border-radius: 1px;
+    text-align: center;
+}
+footer p{
+    color: white;
+    font-size: 1.2em;
+}
